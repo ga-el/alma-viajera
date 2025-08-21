@@ -1,0 +1,36 @@
+<svg width="400" height="250" viewBox="0 0 400 250" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Cielo -->
+  <rect width="400" height="250" fill="url(#skyGradient)"/>
+  
+  <!-- Montañas -->
+  <path d="M0 180L80 120L160 150L240 100L320 140L400 110V250H0V180Z" fill="#4A5568"/>
+  <path d="M0 200L60 150L120 170L200 130L280 160L360 140L400 130V250H0V200Z" fill="#2D3748"/>
+  
+  <!-- Sol -->
+  <circle cx="320" cy="60" r="25" fill="#F6AD55"/>
+  <path d="M320 20L320 30M355 60L345 60M320 90L320 100M285 60L295 60M340 35L345 30M340 85L345 90M300 35L295 30M300 85L295 90" stroke="#F6AD55" stroke-width="3" stroke-linecap="round"/>
+  
+  <!-- Pirámide Maya -->
+  <path d="M150 180L120 160L180 160L150 180Z" fill="#8B4513"/>
+  <path d="M120 160L110 150L190 150L180 160L120 160Z" fill="#A0522D"/>
+  <path d="M110 150L100 140L200 140L190 150L110 150Z" fill="#CD853F"/>
+  <path d="M100 140L90 130L210 130L200 140L100 140Z" fill="#DEB887"/>
+  
+  <!-- Cactus -->
+  <ellipse cx="80" cy="200" rx="8" ry="30" fill="#228B22"/>
+  <ellipse cx="68" cy="190" rx="6" ry="20" fill="#228B22"/>
+  <ellipse cx="92" cy="185" rx="6" ry="25" fill="#228B22"/>
+  
+  <!-- Águila (silueta) -->
+  <path d="M300 80C295 78 290 82 295 85C290 88 300 90 305 85C310 88 320 86 315 83C320 80 315 76 310 78C315 75 305 73 300 80Z" fill="#2D3748"/>
+  
+  <!-- Texto decorativo -->
+  <text x="200" y="230" font-family="serif" font-size="18" fill="#2D3748" text-anchor="middle">México Mágico</text>
+  
+  <defs>
+    <linearGradient id="skyGradient" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#87CEEB"/>
+      <stop offset="100%" style="stop-color:#FFE4B5"/>
+    </linearGradient>
+  </defs>
+</svg>

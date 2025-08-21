@@ -1,0 +1,478 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alma Viajera - Experiencias Auténticas de México</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Playfair+Display:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header/Navigation -->
+    <header class="header" id="header">
+        <nav class="nav">
+            <div class="nav-logo">
+                <img src="componentes/Logo Alma Viajera.png" alt="Alma Viajera" class="logo">
+                <span>Alma Viajera</span>
+            </div>
+            <ul class="nav-menu" id="nav-menu">
+                <li><a href="#inicio" class="nav-link">Inicio</a></li>
+                <li><a href="#destinos" class="nav-link">Destinos</a></li>
+                <li><a href="#paquetes" class="nav-link">Paquetes</a></li>
+                <li><a href="#servicios" class="nav-link">Servicios</a></li>
+                <li><a href="#nosotros" class="nav-link">Nosotros</a></li>
+                <li><a href="#contacto" class="nav-link">Contacto</a></li>
+            </ul>
+            <div class="nav-toggle" id="nav-toggle">
+                <i class="fas fa-bars"></i>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero/Banner Section -->
+    <section class="hero" id="inicio">
+        <div class="floating-elements"></div>
+        <div class="hero-container">
+            <div class="hero-content">
+                <h1 class="hero-title">Descubre el Mundo con <span>Alma Viajera</span></h1>
+                <p class="hero-subtitle">Convierte tus sueños de viaje en realidad. Experiencias únicas, destinos increíbles y momentos inolvidables te esperan.</p>
+                <div class="hero-buttons">
+                    <a href="#paquetes" class="btn btn-primary">
+                        <i class="fas fa-compass"></i>
+                        Explorar Destinos
+                    </a>
+                    <a href="#contacto" class="btn btn-secondary">
+                        <i class="fas fa-paper-plane"></i>
+                        Cotizar Viaje
+                    </a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <img src="componentes/Banner alma Viajera_.png" alt="Alma Viajera - Viajes increíbles">
+            </div>
+        </div>
+        <div class="hero-stats">
+            <div class="stat">
+                <span class="stat-number">500+</span>
+                <span class="stat-text">Destinos</span>
+            </div>
+            <div class="stat">
+                <span class="stat-number">10K+</span>
+                <span class="stat-text">Clientes Felices</span>
+            </div>
+            <div class="stat">
+                <span class="stat-number">15+</span>
+                <span class="stat-text">Años de Experiencia</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Search Bar -->
+    <section class="search-section">
+        <div class="container">
+            <div class="search-form">
+                <div class="search-input">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <input type="text" placeholder="¿A dónde quieres viajar?">
+                </div>
+                <div class="search-input">
+                    <i class="fas fa-calendar-alt"></i>
+                    <input type="date" placeholder="Fecha de salida">
+                </div>
+                <div class="search-input">
+                    <i class="fas fa-calendar-alt"></i>
+                    <input type="date" placeholder="Fecha de regreso">
+                </div>
+                <div class="search-input">
+                    <i class="fas fa-users"></i>
+                    <select>
+                        <option>1 Persona</option>
+                        <option>2 Personas</option>
+                        <option>3 Personas</option>
+                        <option>4+ Personas</option>
+                    </select>
+                </div>
+                <button class="btn btn-search">
+                    <i class="fas fa-search"></i>
+                    Buscar
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Destinations -->
+    <section class="destinations" id="destinos">
+        <div class="container">
+            <div class="section-header">
+                <h2>Destinos Populares</h2>
+                <p>Descubre los lugares más increíbles del mundo</p>
+            </div>
+            <div class="destinations-grid">
+                <div class="destination-card">
+                    <img src="components/paris.jpg" alt="París">
+                    <div class="destination-info">
+                        <h3>París, Francia</h3>
+                        <p>La Ciudad del Amor</p>
+                        <div class="destination-price">Desde $1,299</div>
+                    </div>
+                </div>
+                <div class="destination-card">
+                    <img src="components/tokyo.jpg" alt="Tokio">
+                    <div class="destination-info">
+                        <h3>Tokio, Japón</h3>
+                        <p>Tradición y Modernidad</p>
+                        <div class="destination-price">Desde $1,899</div>
+                    </div>
+                </div>
+                <div class="destination-card">
+                    <img src="components/bali.jpg" alt="Bali">
+                    <div class="destination-info">
+                        <h3>Bali, Indonesia</h3>
+                        <p>Paraíso Tropical</p>
+                        <div class="destination-price">Desde $999</div>
+                    </div>
+                </div>
+                <div class="destination-card">
+                    <img src="components/machu-picchu.jpg" alt="Machu Picchu">
+                    <div class="destination-info">
+                        <h3>Machu Picchu, Perú</h3>
+                        <p>Maravilla del Mundo</p>
+                        <div class="destination-price">Desde $799</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Travel Packages -->
+    <section class="packages" id="paquetes">
+        <div class="container">
+            <div class="section-header">
+                <h2>Paquetes Especiales</h2>
+                <p>Ofertas diseñadas especialmente para ti</p>
+            </div>
+            <div class="packages-grid">
+                <div class="package-card">
+                    <div class="package-badge">Más Popular</div>
+                    <img src="components/europe-package.jpg" alt="Europa">
+                    <div class="package-content">
+                        <h3>Europa Clásica</h3>
+                        <p>15 días por las principales capitales europeas</p>
+                        <ul class="package-includes">
+                            <li><i class="fas fa-check"></i> Vuelos incluidos</li>
+                            <li><i class="fas fa-check"></i> Hoteles 4 estrellas</li>
+                            <li><i class="fas fa-check"></i> Desayunos</li>
+                            <li><i class="fas fa-check"></i> Guía especializado</li>
+                        </ul>
+                        <div class="package-price">
+                            <span class="price-old">$3,999</span>
+                            <span class="price-new">$2,999</span>
+                        </div>
+                        <button class="btn btn-package">Ver Detalles</button>
+                    </div>
+                </div>
+                <div class="package-card">
+                    <img src="components/asia-package.jpg" alt="Asia">
+                    <div class="package-content">
+                        <h3>Aventura Asiática</h3>
+                        <p>12 días explorando Tailandia, Vietnam y Camboya</p>
+                        <ul class="package-includes">
+                            <li><i class="fas fa-check"></i> Vuelos incluidos</li>
+                            <li><i class="fas fa-check"></i> Hoteles boutique</li>
+                            <li><i class="fas fa-check"></i> Todas las comidas</li>
+                            <li><i class="fas fa-check"></i> Actividades incluidas</li>
+                        </ul>
+                        <div class="package-price">
+                            <span class="price-old">$2,799</span>
+                            <span class="price-new">$2,199</span>
+                        </div>
+                        <button class="btn btn-package">Ver Detalles</button>
+                    </div>
+                </div>
+                <div class="package-card">
+                    <img src="components/america-package.jpg" alt="América">
+                    <div class="package-content">
+                        <h3>Sudamérica Mágica</h3>
+                        <p>10 días por Perú, Bolivia y Chile</p>
+                        <ul class="package-includes">
+                            <li><i class="fas fa-check"></i> Vuelos incluidos</li>
+                            <li><i class="fas fa-check"></i> Hoteles 3-4 estrellas</li>
+                            <li><i class="fas fa-check"></i> Media pensión</li>
+                            <li><i class="fas fa-check"></i> Excursiones</li>
+                        </ul>
+                        <div class="package-price">
+                            <span class="price-old">$2,299</span>
+                            <span class="price-new">$1,799</span>
+                        </div>
+                        <button class="btn btn-package">Ver Detalles</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services -->
+    <section class="services" id="servicios">
+        <div class="container">
+            <div class="section-header">
+                <h2>Nuestros Servicios</h2>
+                <p>Todo lo que necesitas para tu viaje perfecto</p>
+            </div>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-plane"></i>
+                    </div>
+                    <h3>Vuelos</h3>
+                    <p>Las mejores tarifas aéreas y conexiones más convenientes</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-hotel"></i>
+                    </div>
+                    <h3>Hoteles</h3>
+                    <p>Alojamientos de calidad en los mejores destinos</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-car"></i>
+                    </div>
+                    <h3>Transporte</h3>
+                    <p>Renta de autos, traslados y transporte local</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-map-marked-alt"></i>
+                    </div>
+                    <h3>Tours Guiados</h3>
+                    <p>Excursiones con guías expertos en cada destino</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <h3>Seguros de Viaje</h3>
+                    <p>Protección completa para tu tranquilidad</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-headset"></i>
+                    </div>
+                    <h3>Soporte 24/7</h3>
+                    <p>Asistencia completa antes, durante y después del viaje</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Us -->
+    <section class="about" id="nosotros">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text">
+                    <h2>¿Por qué elegir Alma Viajera?</h2>
+                    <p>Con más de 15 años de experiencia en la industria del turismo, nos especializamos en crear experiencias de viaje únicas y memorables. Nuestro equipo de expertos te ayudará a planificar el viaje de tus sueños.</p>
+                    <div class="about-features">
+                        <div class="feature">
+                            <i class="fas fa-award"></i>
+                            <div>
+                                <h4>Experiencia Comprobada</h4>
+                                <p>15 años creando viajes inolvidables</p>
+                            </div>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-users"></i>
+                            <div>
+                                <h4>Equipo Especializado</h4>
+                                <p>Agentes expertos en cada destino</p>
+                            </div>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-heart"></i>
+                            <div>
+                                <h4>Atención Personalizada</h4>
+                                <p>Cada viaje diseñado especialmente para ti</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-image">
+                    <img src="components/about-us.jpg" alt="Sobre Nosotros">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="testimonials">
+        <div class="container">
+            <div class="section-header">
+                <h2>Lo que dicen nuestros clientes</h2>
+                <p>Testimonios reales de viajeros satisfechos</p>
+            </div>
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        <p>"Increíble experiencia con Alma Viajera. Organizaron nuestro viaje a Europa de manera perfecta. ¡Volveremos a viajar con ellos!"</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <img src="components/client1.jpg" alt="María González">
+                        <div>
+                            <h4>María González</h4>
+                            <span>Cliente satisfecha</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        <p>"El mejor servicio que he recibido. Atención personalizada y precios inmejorables. Recomiendo Alma Viajera al 100%."</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <img src="components/client2.jpg" alt="Carlos Ruiz">
+                        <div>
+                            <h4>Carlos Ruiz</h4>
+                            <span>Cliente frecuente</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        <p>"Gracias a Alma Viajera conocí lugares increíbles en Asia. Su equipo se encargó de cada detalle. ¡Excelente trabajo!"</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <img src="components/client3.jpg" alt="Ana Martínez">
+                        <div>
+                            <h4>Ana Martínez</h4>
+                            <span>Aventurera</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="contact" id="contacto">
+        <div class="container">
+            <div class="section-header">
+                <h2>Contáctanos</h2>
+                <p>¿Listo para tu próxima aventura? Estamos aquí para ayudarte</p>
+            </div>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <h4>Dirección</h4>
+                            <p>Av. Principal 123, Ciudad, País</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-phone"></i>
+                        <div>
+                            <h4>Teléfono</h4>
+                            <p>+1 (555) 123-4567</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h4>Email</h4>
+                            <p>info@almaviajera.com</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-clock"></i>
+                        <div>
+                            <h4>Horarios</h4>
+                            <p>Lun - Vie: 9:00 AM - 6:00 PM</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-form">
+                    <form>
+                        <div class="form-group">
+                            <input type="text" placeholder="Nombre completo" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" placeholder="Email" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="tel" placeholder="Teléfono">
+                        </div>
+                        <div class="form-group">
+                            <select required>
+                                <option value="">Tipo de consulta</option>
+                                <option value="cotizacion">Cotización</option>
+                                <option value="informacion">Información</option>
+                                <option value="reclamo">Reclamo</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <textarea placeholder="Mensaje" rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Enviar Mensaje</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                <div class="footer-logo">
+                    <img src="componentes/Logo Alma Viajera.png" alt="Alma Viajera">
+                    <span>Alma Viajera</span>
+                </div>
+                    <p>Tu agencia de viajes de confianza. Convirtiendo sueños en aventuras desde 2008.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Destinos</h4>
+                    <ul>
+                        <li><a href="#">Europa</a></li>
+                        <li><a href="#">Asia</a></li>
+                        <li><a href="#">América</a></li>
+                        <li><a href="#">África</a></li>
+                        <li><a href="#">Oceanía</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Servicios</h4>
+                    <ul>
+                        <li><a href="#">Vuelos</a></li>
+                        <li><a href="#">Hoteles</a></li>
+                        <li><a href="#">Paquetes</a></li>
+                        <li><a href="#">Tours</a></li>
+                        <li><a href="#">Seguros</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Soporte</h4>
+                    <ul>
+                        <li><a href="#">Centro de Ayuda</a></li>
+                        <li><a href="#">Términos y Condiciones</a></li>
+                        <li><a href="#">Política de Privacidad</a></li>
+                        <li><a href="#">Cancelaciones</a></li>
+                        <li><a href="#">Contacto</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Alma Viajera. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

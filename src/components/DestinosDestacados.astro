@@ -1,0 +1,30 @@
+---
+// src/components/DestinosDestacados.astro
+// Podrías usar una librería como Swiper.js para el carrusel.
+---
+<section id="destinos" class="destinos-section">
+    <h2>Explora lo mejor de México</h2>
+    <div class="swiper-container">
+      <div class="swiper-wrapper">
+        <div class="swiper-slide">
+          <img src="images/destino-monarca.jpg" alt="Mariposas Monarca">
+          <div class="card-info">
+            <h3>Descubre la Monarca</h3>
+            <p>Desde $4,500 MXN</p>
+            <p>Un viaje al santuario de la mariposa Monarca en Michoacán.</p>
+            <a href="/paquetes/monarca" class="cta-secundario">Ver detalles del paquete</a>
+          </div>
+        </div>
+        <div class="swiper-slide">
+          <img src="images/destino-oaxaca.jpg" alt="Monte Albán, Oaxaca">
+          <div class="card-info">
+            <h3>Corazón de Oaxaca</h3>
+            <p>Desde $6,200 MXN</p>
+            <p>Explora la gastronomía y las zonas arqueológicas zapotecas.</p>
+            <a href="/paquetes/oaxaca" class="cta-secundario">Ver detalles del paquete</a>
+          </div>
+        </div>
+        </div>
+      <div class="swiper-pagination"></div>
+    </div>
+  </section>
